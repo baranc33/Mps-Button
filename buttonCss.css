@@ -1,0 +1,609 @@
+
+
+/*   MpsButonu Standartı */
+.Mps-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40px;
+    border-radius: 10px;
+    text-decoration: none;
+    cursor: pointer;
+    position: relative;
+    margin-right: 5px; /* bunu kaldırıp bootstrap mx-1~5 arası kullanabilirsiniz.  kullanabilirsiniz. */
+}
+
+.Mps-button, .Mps-ButtonIcon, .Mps-ButtonText {
+    transition: all 0.3s;
+}
+
+    .Mps-button .Mps-ButtonText {
+        transform: translateX(10px);
+        color: #fff;
+        font-weight: 600;
+    }
+
+    .Mps-button .Mps-ButtonIcon {
+        position: absolute;
+        height: 100%;
+        width: 39px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+    }
+
+    .Mps-button .Mps-ButtonIcon {
+        width: 41px;
+        stroke: #fff;
+        font-size: 12px;
+        color: #ffffff;
+    }
+
+    .Mps-button:hover .Mps-ButtonText {
+        color: transparent;
+    }
+
+    .Mps-button:hover .Mps-ButtonIcon {
+        transform: translateX(0);
+        color: #ffffff;
+    }
+
+/*MpsButonu Standartı */
+
+
+/*MpsButonu Renkleri */
+
+.Mps-LightGray {background-color: #aeadad;}
+    .Mps-LightGray .Mps-ButtonIcon {background-color: #949090;}
+    .Mps-LightGray:hover {background: #949090;}
+    .Mps-LightGray:active .Mps-ButtonIcon {background-color: #7a7878;}
+    .Mps-LightGray:active {box-shadow: #7a7878 0px 10px 10px -5px; border: 1px solid #7a7878; background-color: #7a7878;}
+
+.Mps-Gray {background-color: #949090;}
+    .Mps-Gray .Mps-ButtonIcon {background-color: #7a7878;}
+    .Mps-Gray:hover {background: #7a7878;}
+    .Mps-Gray:active .Mps-ButtonIcon {background-color: #6b6a6a;}
+    .Mps-Gray:active {box-shadow: #6b6a6a 0px 10px 10px -5px; border: 1px solid #6b6a6a; background-color: #6b6a6a;}
+
+.Mps-DarkGray {background-color: #7a7878;}
+    .Mps-DarkGray .Mps-ButtonIcon {background-color: #626161;}
+    .Mps-DarkGray:hover {background: #626161;}
+    .Mps-DarkGray:active .Mps-ButtonIcon {background-color: #585858;}
+    .Mps-DarkGray:active {box-shadow: #585858 0px 10px 10px -5px; border: 1px solid #585858; background-color: #585858;}
+
+
+
+.Mps-LightBlack {background-color: #626161;}
+    .Mps-LightBlack .Mps-ButtonIcon {background-color: #525050;}
+    .Mps-LightBlack:hover {background: #525050;}
+    .Mps-LightBlack:active .Mps-ButtonIcon {background-color: #4a4747;}
+    .Mps-LightBlack:active {box-shadow: #4a4747 0px 10px 10px -5px; border: 1px solid #4a4747; background-color: #4a4747;}
+
+.Mps-Black {background-color: #3c3a3a;}
+    .Mps-Black .Mps-ButtonIcon {background-color: #2a2929;}
+    .Mps-Black:hover {background: #2a2929;}
+    .Mps-Black:active .Mps-ButtonIcon {background-color: #000;}
+    .Mps-Black:active {box-shadow: #000 0px 10px 10px -5px; border: 1px solid #000; background-color: #000;}
+
+.Mps-DarkBlack {background-color: #2e2d2d;}
+    .Mps-DarkBlack .Mps-ButtonIcon {background-color: #000;}
+    .Mps-DarkBlack:hover {background: #000;}
+    .Mps-DarkBlack:active .Mps-ButtonIcon {background-color: #2e2d2d;}
+    .Mps-DarkBlack:active {box-shadow: #2e2d2d 0px 10px 10px -5px; border: 1px solid #2e2d2d; background-color: #2e2d2d;}
+
+
+    
+.Mps-LightRed {background-color: #f80808;}
+    .Mps-LightRed .Mps-ButtonIcon {background-color: #d50505;}
+    .Mps-LightRed:hover {background: #d50505;}
+    .Mps-LightRed:active .Mps-ButtonIcon {background-color: #b20f0f;}
+    .Mps-LightRed:active {box-shadow: #b20f0f 0px 10px 10px -5px; border: 1px solid #b20f0f; background-color: #b20f0f;}
+
+.Mps-Red {background-color: #ca0202;}
+    .Mps-Red .Mps-ButtonIcon {background-color: #b20f0f;}
+    .Mps-Red:hover {background: #b20f0f;}
+    .Mps-Red:active .Mps-ButtonIcon {background-color: #a50a0a;}
+    .Mps-Red:active {box-shadow: #a50a0a 0px 10px 10px -5px; border: 1px solid #a50a0a; background-color: #a50a0a;}
+
+.Mps-DarkRed {background-color: #8B0000;}
+    .Mps-DarkRed .Mps-ButtonIcon {background-color: #740505;}
+    .Mps-DarkRed:hover {background: #740505;}
+    .Mps-DarkRed:active .Mps-ButtonIcon {background-color: #530606;}
+    .Mps-DarkRed:active {box-shadow: #530606 0px 10px 10px -5px; border: 1px solid #530606; background-color: #530606;}
+
+
+
+.Mps-LightBej {background-color: #eadea7;}
+    .Mps-LightBej .Mps-ButtonIcon {background-color: #dcd096; color: #858585;}
+     .Mps-LightBej .Mps-ButtonText {color: #858585;} /*Yazı Rengi Değiştirme */
+    .Mps-LightBej:hover {background: #dcd096;}
+    .Mps-LightBej:active .Mps-ButtonIcon {background-color: #d3c584;}
+    .Mps-LightBej:active {box-shadow: #d3c584 0px 10px 10px -5px; border: 1px solid #d3c584; background-color: #d3c584;}
+
+.Mps-Bej {background-color: #d3c584;}
+    .Mps-Bej .Mps-ButtonIcon {background-color: #c1b372;}
+    .Mps-Bej:hover {background: #c1b372;}
+    .Mps-Bej:active .Mps-ButtonIcon {background-color: #b6a869;}
+    .Mps-Bej:active {box-shadow: #b6a869 0px 10px 10px -5px; border: 1px solid #b6a869; background-color: #b6a869;}
+
+.Mps-DarkBej {background-color: #c1b372;}
+    .Mps-DarkBej .Mps-ButtonIcon {background-color: #b6a869;}
+    
+    .Mps-DarkBej:hover {background: #b6a869;}
+    .Mps-DarkBej:active .Mps-ButtonIcon {background-color: #9b8e55;}
+    .Mps-DarkBej:active {box-shadow: #9b8e55 0px 10px 10px -5px; border: 1px solid #9b8e55; background-color: #9b8e55;}
+
+
+
+.Mps-LightYellow {background-color: #fffb40;}
+    .Mps-LightYellow .Mps-ButtonIcon {background-color: #f5f005; color: #858585;}
+     .Mps-LightYellow .Mps-ButtonText {color: #858585;} /*Yazı Rengi Değiştirme */
+    .Mps-LightYellow:hover {background: #f5f005; }
+    .Mps-LightYellow:active .Mps-ButtonIcon {background-color: #feea0e;}
+    .Mps-LightYellow:active {box-shadow: #feea0e 0px 10px 10px -5px; border: 1px solid #feea0e;  background-color: #feea0e;}
+
+.Mps-Yellow {background-color: #fbec43;}
+    .Mps-Yellow .Mps-ButtonIcon {background-color: #f5e31e;}
+    .Mps-Yellow:hover {background: #f5e31e;}
+    .Mps-Yellow:active .Mps-ButtonIcon {background-color: #eedb06;}
+    .Mps-Yellow:active {box-shadow: #eedb06 0px 10px 10px -5px; border: 1px solid #eedb06; background-color: #eedb06;}
+
+.Mps-DarkYellow {background-color: #f5e31e;}
+    .Mps-DarkYellow .Mps-ButtonIcon {background-color: #eedb10;}
+    .Mps-DarkYellow:hover {background: #eedb10;}
+    .Mps-DarkYellow:active .Mps-ButtonIcon {background-color: #e4d105;}
+    .Mps-DarkYellow:active {box-shadow: #e4d105 0px 10px 10px -5px; border: 1px solid #e4d105; background-color: #e4d105;}
+
+
+
+.Mps-LightOrange {background-color: #fabc28;}
+    .Mps-LightOrange .Mps-ButtonIcon {background-color: #f2b115;}
+    .Mps-LightOrange:hover {background: #f2b115;}
+    .Mps-LightOrange:active .Mps-ButtonIcon {background-color: #f2b115;}
+    .Mps-LightOrange:active {box-shadow: #db9b04 0px 10px 10px -5px; border: 1px solid #f2b115; background-color: #db9b04;}
+
+.Mps-Orange {background-color: #f8a024;}
+    .Mps-Orange .Mps-ButtonIcon {background-color: #f38f04;}
+    .Mps-Orange:hover {background: #f38f04;}
+    .Mps-Orange:active .Mps-ButtonIcon {background-color: #e48605;}
+    .Mps-Orange:active {box-shadow: #e48605 0px 10px 10px -5px; border: 1px solid #e48605; background-color: #e48605;}
+
+.Mps-DarkOrange {background-color: #f38f04;}
+    .Mps-DarkOrange .Mps-ButtonIcon {background-color: #e47905;}
+    .Mps-DarkOrange:hover {background: #e47905;}
+    .Mps-DarkOrange:active .Mps-ButtonIcon {background-color: #c16604;}
+    .Mps-DarkOrange:active {box-shadow: #c16604 0px 10px 10px -5px; border: 1px solid #c16604; background-color: #c16604;}
+
+
+
+.Mps-LightBrown {background-color: #b59675;}
+    .Mps-LightBrown .Mps-ButtonIcon {background-color: #a18362;}
+    .Mps-LightBrown:hover {background: #a18362;}
+    .Mps-LightBrown:active .Mps-ButtonIcon {background-color: #8e7252;}
+    .Mps-LightBrown:active {box-shadow: #a18362 0px 10px 10px -5px; border: 1px solid #a18362; background-color: #a18362;}
+
+.Mps-Brown {background-color: #a18362;}
+    .Mps-Brown .Mps-ButtonIcon {background-color: #8e7252;}
+    .Mps-Brown:hover {background: #8e7252;}
+    .Mps-Brown:active .Mps-ButtonIcon {background-color: #81623e;}
+    .Mps-Brown:active {box-shadow: #81623e 0px 10px 10px -5px; border: 1px solid #81623e; background-color: #81623e;}
+
+.Mps-DarkBrown {background-color: #8e7252;}
+    .Mps-DarkBrown .Mps-ButtonIcon {background-color: #81623e;}
+    .Mps-DarkBrown:hover {background: #81623e;}
+    .Mps-DarkBrown:active .Mps-ButtonIcon {background-color: #674d2f;}
+    .Mps-DarkBrown:active {box-shadow: #674d2f 0px 10px 10px -5px; border: 1px solid #674d2f; background-color: #674d2f;}
+
+
+
+.Mps-LightGreen {background-color: #6ee0af;}
+    .Mps-LightGreen .Mps-ButtonIcon {background-color: #41d897;}
+    .Mps-LightGreen:hover {background: #41d897;}
+    .Mps-LightGreen:active .Mps-ButtonIcon {background-color: #11d581;}
+    .Mps-LightGreen:active {box-shadow: #11d581 0px 10px 10px -5px; border: 1px solid #11d581; background-color: #11d581;}
+
+.Mps-Green {background-color: #29cf2c;}
+    .Mps-Green .Mps-ButtonIcon {background-color: #14c317;}
+    .Mps-Green:hover {background: #14c317;}
+    .Mps-Green:active .Mps-ButtonIcon {background-color: #10b713;}
+    .Mps-Green:active {box-shadow: #10b713 0px 10px 10px -5px; border: 1px solid #10b713; background-color: #10b713;}
+
+.Mps-DarkGreen {background-color: #3aa856;}
+    .Mps-DarkGreen .Mps-ButtonIcon {background-color: #34974d;}
+    .Mps-DarkGreen:hover {background: #34974d;}
+    .Mps-DarkGreen:active .Mps-ButtonIcon {background-color: #2e8644;}
+    .Mps-DarkGreen:active {box-shadow: #2e8644 0px 10px 10px -5px; border: 1px solid #2e8644; background-color: #2e8644;}
+
+
+
+.Mps-LightGreenBlue {background-color: #9ef2e3;}
+    .Mps-LightGreenBlue .Mps-ButtonIcon {background-color: #70e8d2;}
+    .Mps-LightGreenBlue:hover {background: #70e8d2;}
+    .Mps-LightGreenBlue:active .Mps-ButtonIcon {background-color: #48d8be;}
+    .Mps-LightGreenBlue:active {box-shadow: #48d8be 0px 10px 10px -5px; border: 1px solid #48d8be; background-color: #48d8be;}
+
+.Mps-GreenBlue {background-color: #70e8d2;}
+    .Mps-GreenBlue .Mps-ButtonIcon {background-color: #48d8be;}
+    .Mps-GreenBlue:hover {background: #48d8be;}
+    .Mps-GreenBlue:active .Mps-ButtonIcon {background-color: #22ceaf;}
+    .Mps-GreenBlue:active {box-shadow: #22ceaf 0px 10px 10px -5px; border: 1px solid #22ceaf; background-color: #22ceaf;}
+
+.Mps-DarkGreenBlue {background-color: #1bb79b;}
+    .Mps-DarkGreenBlue .Mps-ButtonIcon {background-color: #0aa589;}
+    .Mps-DarkGreenBlue:hover {background: #0aa589;}
+    .Mps-DarkGreenBlue:active .Mps-ButtonIcon {background-color: #0c8771;}
+    .Mps-DarkGreenBlue:active {box-shadow: #0c8771 0px 10px 10px -5px; border: 1px solid #0c8771; background-color: #0c8771;}
+
+
+
+.Mps-LightHaki {background-color: #688687;}
+    .Mps-LightHaki .Mps-ButtonIcon {background-color: #4e7375;}
+    .Mps-LightHaki:hover {background: #4e7375;}
+    .Mps-LightHaki:active .Mps-ButtonIcon {background-color: #3c6062;}
+    .Mps-LightHaki:active {box-shadow: #3c6062 0px 10px 10px -5px; border: 1px solid #3c6062; background-color: #3c6062;}
+
+.Mps-Haki {background-color: #4e7375;}
+    .Mps-Haki .Mps-ButtonIcon {background-color: #3c6062;}
+    .Mps-Haki:hover {background: #3c6062;}
+    .Mps-Haki:active .Mps-ButtonIcon {background-color: #264B4D;}
+    .Mps-Haki:active {box-shadow: #264B4D 0px 10px 10px -5px; border: 1px solid #264B4D; background-color: #264B4D;}
+
+.Mps-DarkHaki {background-color: #3c6062;}
+    .Mps-DarkHaki .Mps-ButtonIcon {background-color: #264B4D;}
+    .Mps-DarkHaki:hover {background: #264B4D;}
+    .Mps-DarkHaki:active .Mps-ButtonIcon {background-color: #1c4042;}
+    .Mps-DarkHaki:active {box-shadow: #0c8771 0px 10px 10px -5px; border: 1px solid #1c4042; background-color: #0c8771;}
+
+
+
+.Mps-LightinfoBlue {background-color: #60e1fb;}
+    .Mps-LightinfoBlue .Mps-ButtonIcon {background-color: #2BD1F2;}
+    .Mps-LightinfoBlue:hover {background: #2BD1F2;}
+    .Mps-LightinfoBlue:active .Mps-ButtonIcon {background-color: #1bc3e5;}
+    .Mps-LightinfoBlue:active {box-shadow: #1bc3e5 0px 10px 10px -5px; border: 1px solid #1bc3e5; background-color: #1bc3e5;}
+
+.Mps-infoBlue {background-color: #2BD1F2;}
+    .Mps-infoBlue .Mps-ButtonIcon {background-color: #1bc3e5;}
+    .Mps-infoBlue:hover {background: #1bc3e5;}
+    .Mps-infoBlue:active .Mps-ButtonIcon {background-color: #1aa8c4;}
+    .Mps-infoBlue:active {box-shadow: #1aa8c4 0px 10px 10px -5px; border: 1px solid #1aa8c4; background-color: #1aa8c4;}
+
+.Mps-DarkinfoBlue {background-color: #51b1c4;}
+    .Mps-DarkinfoBlue .Mps-ButtonIcon {background-color: #1aa8c4;}
+    .Mps-DarkinfoBlue:hover {background: #1aa8c4;}
+    .Mps-DarkinfoBlue:active .Mps-ButtonIcon {background-color: #0a91bd;}
+    .Mps-DarkinfoBlue:active {box-shadow: #0a91bd 0px 10px 10px -5px; border: 1px solid #0a91bd; background-color: #0a91bd;}
+
+
+
+
+.Mps-LightBlue {background-color: #609ed1;}
+    .Mps-LightBlue .Mps-ButtonIcon {background-color: #518fc3;}
+    .Mps-LightBlue:hover {background: #518fc3;}
+    .Mps-LightBlue:active .Mps-ButtonIcon {background-color: #4184bd;}
+    .Mps-LightBlue:active {box-shadow: #4184bd 0px 10px 10px -5px; border: 1px solid #4184bd; background-color: #4184bd;}
+
+.Mps-Blue {background-color: #4682b4;}
+    .Mps-Blue .Mps-ButtonIcon {background-color: #3975a7;}
+    .Mps-Blue:hover {background: #316a99;}
+    .Mps-Blue:active .Mps-ButtonIcon {background-color: #295f8b;}
+    .Mps-Blue:active {box-shadow: #295f8b 0px 10px 10px -5px; border: 1px solid #295f8b; background-color: #295f8b;}
+
+.Mps-DarkBlue {background-color: #316a99;}
+    .Mps-DarkBlue .Mps-ButtonIcon {background-color: #205682;}
+    .Mps-DarkBlue:hover {background: #205682;}
+    .Mps-DarkBlue:active .Mps-ButtonIcon {background-color: #124874;}
+    .Mps-DarkBlue:active {box-shadow: #124874 0px 10px 10px -5px; border: 1px solid #124874; background-color: #124874;}
+
+
+
+.Mps-LightParliamentBlue {background-color: #5d9bf6;}
+    .Mps-LightParliamentBlue .Mps-ButtonIcon {background-color: #4488eb;}
+    .Mps-LightParliamentBlue:hover {background: #4488eb;}
+    .Mps-LightParliamentBlue:active .Mps-ButtonIcon {background-color: #2571e0;}
+    .Mps-LightParliamentBlue:active {box-shadow: #2571e0 0px 10px 10px -5px; border: 1px solid #2571e0; background-color: #2571e0;}
+
+.Mps-ParliamentBlue {background-color: #4488eb;}
+    .Mps-ParliamentBlue .Mps-ButtonIcon {background-color: #2571e0;}
+    .Mps-ParliamentBlue:hover {background: #2571e0;}
+    .Mps-ParliamentBlue:active .Mps-ButtonIcon {background-color: #1162d7;}
+    .Mps-ParliamentBlue:active {box-shadow: #1162d7 0px 10px 10px -5px; border: 1px solid #1162d7; background-color: #1162d7;}
+
+.Mps-DarkParliamentBlue {background-color: #2571e0;}
+    .Mps-DarkParliamentBlue .Mps-ButtonIcon {background-color: #0b5cd1;}
+    .Mps-DarkParliamentBlue:hover {background: #0b5cd1;}
+    .Mps-DarkParliamentBlue:active .Mps-ButtonIcon {background-color: #074db1;}
+    .Mps-DarkParliamentBlue:active {box-shadow: #074db1 0px 10px 10px -5px; border: 1px solid #074db1; background-color: #074db1;}
+
+
+
+.Mps-LightSaxBlue {background-color: #1a70f7;}
+    .Mps-LightSaxBlue .Mps-ButtonIcon {background-color: #0359de;}
+    .Mps-LightSaxBlue:hover {background: #0359de;}
+    .Mps-LightSaxBlue:active .Mps-ButtonIcon {background-color: #054dbd;}
+    .Mps-LightSaxBlue:active {box-shadow: #054dbd 0px 10px 10px -5px; border: 1px solid #054dbd; background-color: #054dbd;}
+
+.Mps-SaxBlue {background-color: #0359de;}
+    .Mps-SaxBlue .Mps-ButtonIcon {background-color: #054dbd;}
+    .Mps-SaxBlue:hover {background: #054dbd;}
+    .Mps-SaxBlue:active .Mps-ButtonIcon {background-color: #0141a5;}
+    .Mps-SaxBlue:active {box-shadow: #0141a5 0px 10px 10px -5px; border: 1px solid #0141a5; background-color: #0141a5;}
+
+.Mps-DarkSaxBlue {background-color: #054dbd;}
+    .Mps-DarkSaxBlue .Mps-ButtonIcon {background-color: #0141a5;}
+    .Mps-DarkSaxBlue:hover {background: #0141a5;}
+    .Mps-DarkSaxBlue:active .Mps-ButtonIcon {background-color: #02388b;}
+    .Mps-DarkSaxBlue:active {box-shadow: #02388b 0px 10px 10px -5px; border: 1px solid #02388b; background-color: #02388b;}
+
+
+
+.Mps-LightNavyBlue {background-color: #3d47fc;}
+    .Mps-LightNavyBlue .Mps-ButtonIcon {background-color: #2834ff;}
+    .Mps-LightNavyBlue:hover {background: #2834ff;}
+    .Mps-LightNavyBlue:active .Mps-ButtonIcon {background-color: #0f1bf5;}
+    .Mps-LightNavyBlue:active {box-shadow: #0f1bf5 0px 10px 10px -5px; border: 1px solid #0f1bf5; background-color: #0f1bf5;}
+
+.Mps-NavyBlue {background-color: #2834ff;}
+    .Mps-NavyBlue .Mps-ButtonIcon {background-color: #0511ef;}
+    .Mps-NavyBlue:hover {background: #0511ef;}
+    .Mps-NavyBlue:active .Mps-ButtonIcon {background-color: #0610c4;}
+    .Mps-NavyBlue:active {box-shadow: #0610c4 0px 10px 10px -5px; border: 1px solid #0610c4; background-color: #0610c4;}
+
+.Mps-DarkNavyBlue {background-color: #242dc2;}
+    .Mps-DarkNavyBlue .Mps-ButtonIcon {background-color: #0610c4;}
+    .Mps-DarkNavyBlue:hover {background: #0610c4;}
+    .Mps-DarkNavyBlue:active .Mps-ButtonIcon {background-color: #00077e;}
+    .Mps-DarkNavyBlue:active {box-shadow: #00077e 0px 10px 10px -5px; border: 1px solid #00077e; background-color: #00077e;}
+
+
+
+
+
+.Mps-LightPurple {background-color: #e36bfb;}
+    .Mps-LightPurple .Mps-ButtonIcon {background-color: #c935e6;}
+    .Mps-LightPurple:hover {background: #c935e6;}
+    .Mps-LightPurple:active .Mps-ButtonIcon {background-color: #ab15c8;}
+    .Mps-LightPurple:active {box-shadow: #ab15c8 0px 10px 10px -5px; border: 1px solid #ab15c8; background-color: #ab15c8;}
+
+.Mps-Purple {background-color: #c935e6;}
+    .Mps-Purple .Mps-ButtonIcon {background-color: #ab15c8;}
+    .Mps-Purple:hover {background: #ab15c8;}
+    .Mps-Purple:active .Mps-ButtonIcon {background-color: #9a06b6;}
+    .Mps-Purple:active {box-shadow: #9a06b6 0px 10px 10px -5px; border: 1px solid #9a06b6; background-color: #9a06b6; }
+
+.Mps-DarkPurple {background-color: #ab15c8;}
+    .Mps-DarkPurple .Mps-ButtonIcon {background: #9403b0;}
+    .Mps-DarkPurple:hover {background: #9403b0;}
+    .Mps-DarkPurple:active .Mps-ButtonIcon {background-color: #710586; }
+    .Mps-DarkPurple:active {box-shadow: #710586 0px 10px 10px -5px; border: 1px solid #710586; background-color: #710586;}
+
+
+ 
+
+/*MpsButonu Renkleri */
+
+/*MpsButonu Ölçüleri */
+ 
+.Mps-50 { width: 50px; }
+.Mps-50 .Mps-ButtonIcon { transform: translateX(10px); }
+.Mps-50:hover .Mps-ButtonIcon { width: 50px; }
+
+.Mps-55 { width: 55px; }
+.Mps-55 .Mps-ButtonIcon { transform: translateX(15px); }
+.Mps-55:hover .Mps-ButtonIcon { width: 55px; }
+
+.Mps-60 { width: 60px; }
+.Mps-60 .Mps-ButtonIcon { transform: translateX(20px); }
+.Mps-60:hover .Mps-ButtonIcon { width: 60px; }
+
+.Mps-65 { width: 65px; }
+.Mps-65 .Mps-ButtonIcon { transform: translateX(25px); }
+.Mps-65:hover .Mps-ButtonIcon { width: 65px; }
+
+.Mps-70 { width: 70px; }
+.Mps-70 .Mps-ButtonIcon { transform: translateX(30px); }
+.Mps-70:hover .Mps-ButtonIcon { width: 70px; }
+
+.Mps-75 { width: 75px; }
+.Mps-75 .Mps-ButtonIcon { transform: translateX(35px); }
+.Mps-75:hover .Mps-ButtonIcon { width: 75px; }
+
+.Mps-80 { width: 80px; }
+.Mps-80 .Mps-ButtonIcon { transform: translateX(40px); }
+.Mps-80:hover .Mps-ButtonIcon { width: 80px; }
+
+.Mps-85 { width: 85px; }
+.Mps-85 .Mps-ButtonIcon { transform: translateX(45px); }
+.Mps-85:hover .Mps-ButtonIcon { width: 85px; }
+
+.Mps-90 { width: 90px; }
+.Mps-90 .Mps-ButtonIcon { transform: translateX(50px); }
+.Mps-90:hover .Mps-ButtonIcon { width: 90px; }
+
+.Mps-95 { width: 95px; }
+.Mps-95 .Mps-ButtonIcon { transform: translateX(55px); }
+.Mps-95:hover .Mps-ButtonIcon { width: 95px; }
+
+.Mps-100 { width: 100px; }
+.Mps-100 .Mps-ButtonIcon { transform: translateX(60px); }
+.Mps-100:hover .Mps-ButtonIcon { width: 100px; }
+
+.Mps-105 { width: 105px; }
+.Mps-105 .Mps-ButtonIcon { transform: translateX(65px); }
+.Mps-105:hover .Mps-ButtonIcon { width: 105px; }
+
+.Mps-110 { width: 110px; }
+.Mps-110 .Mps-ButtonIcon { transform: translateX(70px); }
+.Mps-110:hover .Mps-ButtonIcon { width: 110px; }
+
+.Mps-115 { width: 115px; }
+.Mps-115 .Mps-ButtonIcon { transform: translateX(75px); }
+.Mps-115:hover .Mps-ButtonIcon { width: 115px; }
+
+.Mps-120 { width: 120px; }
+.Mps-120 .Mps-ButtonIcon { transform: translateX(80px); }
+.Mps-120:hover .Mps-ButtonIcon { width: 120px; }
+
+.Mps-125 { width: 125px; }
+.Mps-125 .Mps-ButtonIcon { transform: translateX(85px); }
+.Mps-125:hover .Mps-ButtonIcon { width: 125px; }
+
+.Mps-130 { width: 130px; }
+.Mps-130 .Mps-ButtonIcon { transform: translateX(90px); }
+.Mps-130:hover .Mps-ButtonIcon { width: 130px; }
+
+.Mps-135 { width: 135px; }
+.Mps-135 .Mps-ButtonIcon { transform: translateX(95px); }
+.Mps-135:hover .Mps-ButtonIcon { width: 135px; }
+
+.Mps-140 { width: 140px; }
+.Mps-140 .Mps-ButtonIcon { transform: translateX(100px); }
+.Mps-140:hover .Mps-ButtonIcon { width: 140px; }
+
+.Mps-145 { width: 145px; }
+.Mps-145 .Mps-ButtonIcon { transform: translateX(105px); }
+.Mps-145:hover .Mps-ButtonIcon { width: 145px; }
+
+.Mps-150 { width: 150px; }
+.Mps-150 .Mps-ButtonIcon { transform: translateX(110px); }
+.Mps-150:hover .Mps-ButtonIcon { width: 150px; }
+
+.Mps-155 { width: 155px; }
+.Mps-155 .Mps-ButtonIcon { transform: translateX(115px); }
+.Mps-155:hover .Mps-ButtonIcon { width: 155px; }
+
+.Mps-160 { width: 160px; }
+.Mps-160 .Mps-ButtonIcon { transform: translateX(120px); }
+.Mps-160:hover .Mps-ButtonIcon { width: 160px; }
+
+.Mps-165 { width: 165px; }
+.Mps-165 .Mps-ButtonIcon { transform: translateX(125px); }
+.Mps-165:hover .Mps-ButtonIcon { width: 165px; }
+
+.Mps-170 { width: 170px; }
+.Mps-170 .Mps-ButtonIcon { transform: translateX(130px); }
+.Mps-170:hover .Mps-ButtonIcon { width: 170px; }
+
+.Mps-175 { width: 175px; }
+.Mps-175 .Mps-ButtonIcon { transform: translateX(135px); }
+.Mps-175:hover .Mps-ButtonIcon { width: 175px; }
+
+.Mps-180 { width: 180px; }
+.Mps-180 .Mps-ButtonIcon { transform: translateX(140px); }
+.Mps-180:hover .Mps-ButtonIcon { width: 180px; }
+
+.Mps-185 { width: 185px; }
+.Mps-185 .Mps-ButtonIcon { transform: translateX(145px); }
+.Mps-185:hover .Mps-ButtonIcon { width: 185px; }
+
+.Mps-190 { width: 190px; }
+.Mps-190 .Mps-ButtonIcon { transform: translateX(150px); }
+.Mps-190:hover .Mps-ButtonIcon { width: 190px; }
+
+.Mps-195 { width: 195px; }
+.Mps-195 .Mps-ButtonIcon { transform: translateX(155px); }
+.Mps-195:hover .Mps-ButtonIcon { width: 195px; }
+
+.Mps-200 { width: 200px; }
+.Mps-200 .Mps-ButtonIcon { transform: translateX(160px); }
+.Mps-200:hover .Mps-ButtonIcon { width: 200px; }
+
+.Mps-205 { width: 205px; }
+.Mps-205 .Mps-ButtonIcon { transform: translateX(165px); }
+.Mps-205:hover .Mps-ButtonIcon { width: 205px; }
+
+.Mps-210 { width: 210px; }
+.Mps-210 .Mps-ButtonIcon { transform: translateX(170px); }
+.Mps-210:hover .Mps-ButtonIcon { width: 210px; }
+
+.Mps-215 { width: 215px; }
+.Mps-215 .Mps-ButtonIcon { transform: translateX(175px); }
+.Mps-215:hover .Mps-ButtonIcon { width: 215px; }
+
+.Mps-220 { width: 220px; }
+.Mps-220 .Mps-ButtonIcon { transform: translateX(180px); }
+.Mps-220:hover .Mps-ButtonIcon { width: 220px; }
+
+.Mps-225 { width: 225px; }
+.Mps-225 .Mps-ButtonIcon { transform: translateX(185px); }
+.Mps-225:hover .Mps-ButtonIcon { width: 225px; }
+
+.Mps-230 { width: 230px; }
+.Mps-230 .Mps-ButtonIcon { transform: translateX(190px); }
+.Mps-230:hover .Mps-ButtonIcon { width: 230px; }
+
+.Mps-235 { width: 235px; }
+.Mps-235 .Mps-ButtonIcon { transform: translateX(195px); }
+.Mps-235:hover .Mps-ButtonIcon { width: 235px; }
+
+.Mps-240 { width: 240px; }
+.Mps-240 .Mps-ButtonIcon { transform: translateX(200px); }
+.Mps-240:hover .Mps-ButtonIcon { width: 240px; }
+
+.Mps-245 { width: 245px; }
+.Mps-245 .Mps-ButtonIcon { transform: translateX(205px); }
+.Mps-245:hover .Mps-ButtonIcon { width: 245px; }
+
+.Mps-250 { width: 250px; }
+.Mps-250 .Mps-ButtonIcon { transform: translateX(210px); }
+.Mps-250:hover .Mps-ButtonIcon { width: 250px; }
+
+.Mps-255 { width: 255px; }
+.Mps-255 .Mps-ButtonIcon { transform: translateX(215px); }
+.Mps-255:hover .Mps-ButtonIcon { width: 255px; }
+
+.Mps-260 { width: 260px; }
+.Mps-260 .Mps-ButtonIcon { transform: translateX(220px); }
+.Mps-260:hover .Mps-ButtonIcon { width: 260px; }
+
+.Mps-265 { width: 265px; }
+.Mps-265 .Mps-ButtonIcon { transform: translateX(225px); }
+.Mps-265:hover .Mps-ButtonIcon { width: 265px; }
+
+.Mps-270 { width: 270px; }
+.Mps-270 .Mps-ButtonIcon { transform: translateX(230px); }
+.Mps-270:hover .Mps-ButtonIcon { width: 270px; }
+
+.Mps-275 { width: 275px; }
+.Mps-275 .Mps-ButtonIcon { transform: translateX(235px); }
+.Mps-275:hover .Mps-ButtonIcon { width: 275px; }
+
+.Mps-280 { width: 280px; }
+.Mps-280 .Mps-ButtonIcon { transform: translateX(240px); }
+.Mps-280:hover .Mps-ButtonIcon { width: 280px; }
+
+.Mps-285 { width: 285px; }
+.Mps-285 .Mps-ButtonIcon { transform: translateX(245px); }
+.Mps-285:hover .Mps-ButtonIcon { width: 285px; }
+
+.Mps-290 { width: 290px; }
+.Mps-290 .Mps-ButtonIcon { transform: translateX(250px); }
+.Mps-290:hover .Mps-ButtonIcon { width: 290px; }
+
+.Mps-295 { width: 295px; }
+.Mps-295 .Mps-ButtonIcon { transform: translateX(255px); }
+.Mps-295:hover .Mps-ButtonIcon { width: 295px; }
+
+.Mps-300 { width: 300px; }
+.Mps-300 .Mps-ButtonIcon { transform: translateX(260px); }
+.Mps-300:hover .Mps-ButtonIcon { width: 300px; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+/*MpsButonu Ölçüleri */
